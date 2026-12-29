@@ -80,5 +80,12 @@ done
 
 echo "✅ version updated to $NEW_VERSION in all subprojects"
 
-echo "execute: git commit -m \"update nut version\"; git tag -a ${NEW_VERSION} -m \"Version ${NEW_VERSION}\"; git push --tags; git push"
+git status
+
+echo "git commit -m \"update nut version\"; git tag -a ${NEW_VERSION} -m \"Version ${NEW_VERSION}\"; git push --tags; git push"
+
+read
+
+git commit -m "update nut version"; git tag -a ${NEW_VERSION} -m "Version ${NEW_VERSION}"; git push --tags; git push
+
 
